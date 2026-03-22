@@ -13,7 +13,7 @@ function Services() {
     },
     {
       id: 2,
-      title: 'Bathroom Remodeling',
+      title: 'Bathroom',
       icon: '🛁',
       description: 'Create your perfect bathroom with spa-like features, modern fixtures, and efficient layouts that maximize space and comfort.',
       features: ['Vanity Installation', 'Shower/Tub Design', 'Tile Work', 'Fixture Upgrades']

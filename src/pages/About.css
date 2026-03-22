@@ -1,0 +1,277 @@
+.about {
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* About Header */
+.about-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about-header h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.about-header p {
+  font-size: 1.3rem;
+  opacity: 0.95;
+}
+
+/* Story Section */
+.about-story {
+  padding: 80px 20px;
+  background-color: #fff;
+}
+
+.about-story h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.about-story p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Mission & Values */
+.mission-values {
+  padding: 80px 20px;
+  background-color: #f8f9fa;
+}
+
+.mission-value-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.mv-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #f77f00;
+}
+
+.mv-card h3 {
+  color: #667eea;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.mv-card p {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.mv-card ul {
+  list-style: none;
+  padding: 0;
+  color: #666;
+  line-height: 1.8;
+}
+
+.mv-card ul li {
+  padding-left: 25px;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.mv-card ul li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #f77f00;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Why Choose Us */
+.why-choose-us {
+  padding: 80px 20px;
+  background-color: #fff;
+}
+
+.why-choose-us h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: #333;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.why-item {
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.why-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.why-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.why-item h3 {
+  color: #667eea;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.why-item p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Team Section */
+.team {
+  padding: 80px 20px;
+  background-color: #f8f9fa;
+}
+
+.team h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: #333;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.team-member {
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.team-member:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.member-avatar {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.team-member h3 {
+  color: #667eea;
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.member-role {
+  color: #f77f00;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.member-bio {
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* CTA Section */
+.about-cta {
+  background: linear-gradient(135deg, #f77f00 0%, #ff9e3f 100%);
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about-cta h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.about-cta p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+.about-cta .cta-button {
+  background-color: #fff;
+  color: #f77f00;
+  border-color: #fff;
+}
+
+.about-cta .cta-button:hover {
+  background-color: #f0f0f0;
+  border-color: #f0f0f0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-header h1 {
+    font-size: 2rem;
+  }
+
+  .about-header p {
+    font-size: 1rem;
+  }
+
+  .about-story h2,
+  .why-choose-us h2,
+  .team h2,
+  .about-cta h2 {
+    font-size: 2rem;
+  }
+
+  .about-story p {
+    font-size: 1rem;
+  }
+
+  .mission-value-grid,
+  .why-grid,
+  .team-grid {
+    gap: 20px;
+  }
+
+  .mission-value-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-story,
+  .mission-values,
+  .why-choose-us,
+  .team,
+  .about-cta {
+    padding: 50px 20px;
+  }
+}

@@ -9,7 +9,7 @@ function Home() {
       <section className="hero">
         <div className="hero-content">
           <h1>Transform Your House Into Your Dream Home</h1>
-          <p>Professional house reforming and renovation services for modern living</p>
+          <p>Professional house reforming and renovation services for modern living. Please contact me, I am very interested in helping you achieve your dream home.</p>
           <Link to="/contact" className="cta-button">
             Get a Free Quote
           </Link>
